@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <title>Week 2 - Enhanced HTML Elements</title>
+            <!-- Adding a Favicon (Small Icon in Browser Tab) -->
+            <link rel="icon" type="image/png" href="favicon.png">
+        </head>
+        <body>
+            <h2>Definition Lists</h2>
+            <dl>
+                <dt>Backend</dt>
+                <dd>A 'server' software that users do not interact with directly and where application logic resides.</dd>
+                <dt>Frontend</dt>
+                <dd>The presentation layer of software where users interact with.</dd>
+            </dl>
+            <h2>Nested Lists</h2>
+            <ul>
+                <li>Fruits
+                    <ol type="a">
+                        <li>Apple
+                            <ul>
+                                <li>Red Apple</li>
+                                <li>Green Apple</li>
+                            </ul>
+                        </li>
+                        <li>Banana</li>
+                        <li>Cherry</li>
+                    </ol>
+                </li>
+                <li>Vegetables
+                    <ol type="i">
+                        <li>Carrot</li>
+                        <li>Broccoli</li>
+                        <li>Spinach</li>
+                    </ol>
+                </li>
+            </ul>
+
+            <!-- Nested from lms -->
+             <ul>
+  <li>Fruits
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+    </ul>
+  </li>
+  <li>Vegetables
+    <ul type="square">
+      <li>Carrot</li>
+      <li>Spinach</li>
+    </ul>
+  </li>
+</ul>
+
+
+            <h2>Image</h2>
+            <img src="breakfast.jpg" alt="picture of breakfast" width="350" height="200">
+            <img src="https://images.pexels.com/photos/32822357/pexels-photo-32822357.jpeg" alt="Picture of a horse." width="300" height="250">
+            <h2>Video</h2>
+            <video controls width="350" height="200">
+                <source src="https://videos.pexels.com/video-files/3987730/3987730-hd_1920_1080_24fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <h2>Audio</h2>
+            <audio controls>
+                <source src="" type="audio/mpeg">
+                Your browser does not support audio playback.
+            </audio>
+            <h2>Tables</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Header 1</th>
+                        <th>Header 2</th>
+                        <th>Header 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Row 1, Cell 1</td>
+                        <td>Row 1, Cell 2</td>
+                        <td>Row 1, Cell 3</td>
+                    </tr>
+                    <tr>
+                        <td>Row 2, Cell 1</td>
+                        <td>Row 2, Cell 2</td>
+                        <td>Row 2, Cell 3</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Country</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>John</td>
+      <td>25</td>
+      <td>USA</td>
+    </tr>
+    <tr>
+      <td>Jane</td>
+      <td>30</td>
+      <td>Canada</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Adding a Table Caption -->
+ <table border="1">
+  <caption>Employee Data</caption>
+  <tr>
+    <th>Name</th>
+    <th>Position</th>
+  </tr>
+  <tr>
+    <td>Sarah</td>
+    <td>Manager</td>
+  </tr>
+</table>
+
+<!-- colspan (Merges columns) -->
+
+<!-- <tr>
+  <td colspan="2">Merged Column</td>
+</tr> -->
+
+<!-- rowspan (Merges rows) -->
+<!-- <tr>
+  <td rowspan="2">Merged Row</td>
+  <td>Data 1</td>
+</tr>
+<tr>
+  <td>Data 2</td>
+</tr> -->
+
+
+            <h2>Forms</h2>
+            <form action="location" method="how" enctype="multipart/form-data">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name">
+                <br><br>
+                <label for="username">Username:</label>
+                <input type="text" name="username" required>
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email">
+                <br><br>
+                <label for="profile">Profile Picture:</label>
+                <input type="file" name="profile" id="profile">
+                <br><br>
+                <label for="bio">Bio:</label>
+                <textarea name="bio" id="bio" rows="4" cols="50"></textarea>
+                <br><br>
+                <label for="country">Country:</label>
+                <select name="country" id="country">
+                    <option value="">--Select Country--</option>
+                    <option value="usa">USA</option>
+                    <option value="canada">Canada</option>
+                    <option value="uk">UK</option>  
+                </select>
+                <br><br>
+                <input type="submit" value="Submit">
+                
+            </form>
+
+            <h2>Form with Input Types</h2>
+            <form action="/submit-form" method="post">
+                <input type="text" name="name" placeholder="Enter your name">
+                <input type="email" name="email" placeholder="Enter your email">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="fname">
+                </fieldset>
+                <button type="submit">Submit</button>
+                
+            
+            <h2>Form submit-registration</h2>
+            <form action="/submit-registration" method="post">
+                <input type="text" name="username">
+                <input type="password" name="password">
+                
+                <button type="submit">Register</button>
+            </form>
+            
+        </body>
+    </html>
+               
